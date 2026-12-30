@@ -1,0 +1,8 @@
+{
+  "id": "com.cris.dock_profiles",
+  "name": "Dock & Handheld Profiles",
+  "version": "1.1.0",
+  "author": "cris",
+  "description": "Automatically switches framerate mode, FPS cap, and internal resolution between Handheld and Docked mode (supports 120Hz+ TV output).",
+  "icon": "res/icon.png"
+}
